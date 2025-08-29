@@ -1,0 +1,76 @@
+
+
+body {
+    background-color: #2a72d4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    z-index: 1000;
+  }
+
+  header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  header a:hover {
+    text-decoration: underline;
+  }
+
+  h1 {
+    margin-top: 80px; /* espaço por causa do menu fixo */
+    text-align: center;
+  }
+
+
+/* Caixa centralizada */
+#caixa {
+    background-color: #1e4f91;
+    width: 50%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #000;
+}
+ul{
+    list-style-type: none;
+}
+
+ul li{
+  text-align: left;
+}
+input, select, button {
+    margin: 10px;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Botão */
+button {
+    background-color: #ffcc00;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 30px;
+    font-size: 14px;
+}
